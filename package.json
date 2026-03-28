@@ -1,0 +1,26 @@
+{
+  "name": "ts-future",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts",
+    "watch": "node --watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "husky",
+    "format": "oxfmt src",
+    "lint": "oxlint src",
+    "lint-staged": "lint-staged"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "oxfmt": "latest",
+    "oxlint": "^0.16.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
